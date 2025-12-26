@@ -1,0 +1,7 @@
+project_id = "uytvformslavqawnkzhh"
+
+[functions.analyze-photo]
+verify_jwt = false
+
+[functions.search-photos]
+verify_jwt = false
